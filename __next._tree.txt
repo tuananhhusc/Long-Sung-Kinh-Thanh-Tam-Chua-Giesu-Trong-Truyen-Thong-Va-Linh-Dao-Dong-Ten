@@ -1,0 +1,6 @@
+:HL["/Long-Sung-Kinh-Thanh-Tam-Chua-Giesu-Trong-Truyen-Thong-Va-Linh-Dao-Dong-Ten/_next/static/chunks/eab22426cd1b131d.css","style"]
+:HL["/Long-Sung-Kinh-Thanh-Tam-Chua-Giesu-Trong-Truyen-Thong-Va-Linh-Dao-Dong-Ten/_next/static/media/14e23f9b59180572-s.p.9c448f3c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Long-Sung-Kinh-Thanh-Tam-Chua-Giesu-Trong-Truyen-Thong-Va-Linh-Dao-Dong-Ten/_next/static/media/2a65768255d6b625-s.p.d19752fb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Long-Sung-Kinh-Thanh-Tam-Chua-Giesu-Trong-Truyen-Thong-Va-Linh-Dao-Dong-Ten/_next/static/media/68d403cf9f2c68c5-s.p.f9f15f61.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Long-Sung-Kinh-Thanh-Tam-Chua-Giesu-Trong-Truyen-Thong-Va-Linh-Dao-Dong-Ten/_next/static/media/753b6407f468151f-s.p.504826d2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"buildId":"XZWRZe_qaRzvgNAOErpWa","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
